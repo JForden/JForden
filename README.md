@@ -219,6 +219,7 @@ The website has 5000 monthly visitors(as of 2025), has processed over 3.5 millio
 - Samuel B. Mazzone, **Jack Forden**, and Dennis Brylow. 2024. *Exploring the Potential of Locally Run Large Language (AI) Models for Automated Grading in Introductory Computer Science Courses*. Proceedings of the 2024 Frontiers in Education (FIE 2024). Association for Computing Machinery, Washington DC, USA. *To Appear.*
 
 - **Jack Forden**, Alexander Gebhard, Maverick Berner, and Dennis Brylow. 2024. *MiniJava on RISC-V: A Game of Global Compilers Domination*. Proceedings of the Workshop Dedicated to Jens Palsberg on the Occasion of His 60th Birthday (JENSFEST 2024). Association for Computing Machinery, New York, NY, USA. *To Appear.*
+- https://www.youtube.com/watch?v=4b4W-3dqkbY
 
 - Alexander Gebhard, **Jack Forden**, Oliver Laufenberg, and Dennis Brylow. 2024. *Using Embedded Xinu to Teach Operating Systems on Baremetal RISC-V*. In Proceedings of the 55th ACM Technical Symposium on Computer Science Education V. 1 (SIGCSE 2024). Association for Computing Machinery, New York, NY, USA, 380–386. [https://doi.org/10.1145/3626252.3630959](https://doi.org/10.1145/3626252.3630959)
 
